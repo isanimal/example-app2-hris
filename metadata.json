@@ -1,0 +1,6 @@
+{
+  "name": "HRIS Portal",
+  "description": "Portal Sistem Informasi SDM (Absensi, Cuti, Penggajian) untuk manajemen karyawan secara otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
